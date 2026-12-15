@@ -1,290 +1,280 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
-    <title>Edgar Baudry</title>
-    <link rel="icon" href="icon.ico">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Edgar Baudry, Senior AI Engineer at Salesforce. Explore my browser games, engineering projects, and experience.">
+    <title>Edgar Baudry · AI Engineer and Game Developer</title>
+    <link rel="icon" href="/icon.ico">
+    <link rel="stylesheet" href="/portfolio-motion.css">
 </head>
-<body>
-    <header>
-        <img src="icon.png" alt="Edgar Baudry" style="height: 40px; width: 40px;">
-        <nav>
-            <a href="#top">Home</a>
-            <a href="#projects">Project</a>
-            <a href="#experience">Experience</a>
-            <a href="mailto:edgar.baudry@gmail.com">Contact</a>
-        </nav>
+<body id="top">
+    <div class="page-depth" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="wordmark" href="#top">Edgar Baudry<span>.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="mailto:edgar.baudry@gmail.com">Contact</a>
+            </nav>
+        </div>
     </header>
 
-    <section class="intro">
-        <h1>Edgar Baudry</h1>
-        <p>Software Engineer</p>
-        <p>
-            Hi there! I am a UCLA computer science student graduating in 2024. I work at Activision where I develop backend services to support the player experience. In my free time I'm all about coding projects, machine learning, and leveling up in full-stack development. Let's connect and talk tech!
-        </p>
-    </section>
-
-    <section class="links">
-        <a href="https://github.com/ouragan84?tab=repositories">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#ca72ed" class="bi bi-github" viewBox="0 0 16 16">
-                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
-            </svg>    
-            GitHub
-        </a>
-        <a href="https://www.linkedin.com/in/edgar-baudry-61491b1b1/">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#72bced" class="bi bi-linkedin" viewBox="0 0 16 16">
-                <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
-            </svg>
-            LinkedIn
-        </a>
-        <a href="mailto:edgar.baudry@gmail.com">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#ed7272" class="bi bi-envelope-at-fill" viewBox="0 0 16 16">
-                <path d="M2 2A2 2 0 0 0 .05 3.555L8 8.414l7.95-4.859A2 2 0 0 0 14 2H2Zm-2 9.8V4.698l5.803 3.546L0 11.801Zm6.761-2.97-6.57 4.026A2 2 0 0 0 2 14h6.256A4.493 4.493 0 0 1 8 12.5a4.49 4.49 0 0 1 1.606-3.446l-.367-.225L8 9.586l-1.239-.757ZM16 9.671V4.697l-5.803 3.546.338.208A4.482 4.482 0 0 1 12.5 8c1.414 0 2.675.652 3.5 1.671Z"/>
-                <path d="M15.834 12.244c0 1.168-.577 2.025-1.587 2.025-.503 0-1.002-.228-1.12-.648h-.043c-.118.416-.543.643-1.015.643-.77 0-1.259-.542-1.259-1.434v-.529c0-.844.481-1.4 1.26-1.4.585 0 .87.333.953.63h.03v-.568h.905v2.19c0 .272.18.42.411.42.315 0 .639-.415.639-1.39v-.118c0-1.277-.95-2.326-2.484-2.326h-.04c-1.582 0-2.64 1.067-2.64 2.724v.157c0 1.867 1.237 2.654 2.57 2.654h.045c.507 0 .935-.07 1.18-.18v.731c-.219.1-.643.175-1.237.175h-.044C10.438 16 9 14.82 9 12.646v-.214C9 10.36 10.421 9 12.485 9h.035c2.12 0 3.314 1.43 3.314 3.034v.21Zm-4.04.21v.227c0 .586.227.8.581.8.31 0 .564-.17.564-.743v-.367c0-.516-.275-.708-.572-.708-.346 0-.573.245-.573.791Z"/>
-            </svg>
-            Contact Me
-        </a>
-        <a href="resume">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#76ed72" class="bi bi-file-earmark-text-fill" viewBox="0 0 16 16">
-                <path d="M9.293 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.707A1 1 0 0 0 13.707 4L10 .293A1 1 0 0 0 9.293 0zM9.5 3.5v-2l3 3h-2a1 1 0 0 1-1-1zM4.5 9a.5.5 0 0 1 0-1h7a.5.5 0 0 1 0 1h-7zM4 10.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5zm.5 2.5a.5.5 0 0 1 0-1h4a.5.5 0 0 1 0 1h-4z"/>
-            </svg> 
-            Resume
-        </a>
-    </section>
-    
-    <h1 class="projects-title" id="projects">
-        Projects
-    </h1>
-
-    <section class="projects">
-        <div class="project-card">
-            <img src="pixel-war-banner.png" alt="Project 1 Banner" class="project-banner">
-            <div class="project-details">
-                <h3>Pixel War</h3>
-                <p>An online game where players can place pixels on a shared canvas. Inspired by reddit's r/place.</p>
-                <p><strong>Technologies</strong>: <i>React, JavaScript, Spring boot, Java, PostgreSQL, Websockets</i></p>
-                <a class="try-it-btn" href="https://pixel.edgarbaudry.dev/">Try it out!</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/pixel-war">Front-End Code</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/pixel-war-api">Back-End Code</a>
+    <main id="main">
+        <section class="shell hero" aria-labelledby="intro-title">
+            <div class="intro">
+                <p class="role">Senior AI Engineer at Salesforce</p>
+                <h1 id="intro-title">Edgar<br class="hero-break"> Baudry<span>.</span></h1>
+                <p class="bio">I’m an AI engineer and UCLA computer science graduate. At Regrello, I built AI services for supply chain teams. Outside work, I make browser games and experiment with graphics and machine learning.</p>
+                <div class="profile-links" aria-label="Profiles and résumé">
+                    <a href="https://www.linkedin.com/in/edgar-baudry-61491b1b1/">LinkedIn <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/ouragan84">GitHub <span aria-hidden="true">↗</span></a>
+                    <a href="/resume/">Résumé <span aria-hidden="true">↗</span></a>
+                </div>
             </div>
-        </div>
-    
-        <div class="project-card">
-            <img src="hand-rec-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Hand Gesture Recognition</h3>
-                <p>Uses Machine Learning image processing to extract hand position from live video feed, and recognises a few hand gestures (👍,👎,🤟,✌️,✋)</p>
-                <p><strong>Technologies</strong>: <i>React, JavaScript, Tensorflow</i></p>
-                <a class="try-it-btn" href="https://hand.edgarbaudry.dev/">Try it out!</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/HandGestureRecoginitionReact">Source Code</a>
-            </div>
-        </div>
 
-        <div class="project-card">
-            <img src="sea-of-prospects.png" alt="Sea Of Prospects Banner">
-            <div class="project-details">
-                <h3>Sea of Prospects</h3>
-                <p>An infite ocean simlutated on GPU with accurate foam and reflections, accurate buoyancy physics, built custom render pipeline and shaders.</p>
-                <p><strong>Technologies</strong>: <i>JavaScript, WebGL, GLSL, Lots of Matrix and Vector Math</i></p>
-                <a class="try-it-btn" href="https://ship.edgarbaudry.dev/">Try it out!</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/sea-of-prospects">Source Code</a>
-            </div>
-        </div>
+            <article class="feature" aria-labelledby="quiz-title">
+                <div class="feature-art" aria-hidden="true">
+                    <div class="feature-board">
+                        <span>?</span><span>✦</span><span>?</span>
+                        <span>✦</span><span>?</span><span>✦</span>
+                    </div>
+                </div>
+                <div class="feature-content">
+                    <h2 id="quiz-title">Game Night</h2>
+                    <p>Family trivia for one shared TV and everyone’s phones.</p>
+                    <a class="feature-link" href="https://quiz.edgarbaudry.dev/">Play the quiz <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
+        </section>
 
-        <div class="project-card">
-            <img src="portal-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Portal Web Demo</h3>
-                <p>A simple web reconstruction of the computer game "Portal". Most of the rendering pipeline is done from scratch using projection matrices.</p>
-                <p><strong>Technologies</strong>: <i>JavaScript, Tinygraphics.js, Lots of Matrix and Vector Math</i></p>
-                <a class="try-it-btn" href="https://portal.edgarbaudry.dev/">Try it out!</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/CS-174A-portal-project">Source Code</a>
+        <section class="shell projects" id="projects" aria-labelledby="projects-heading">
+            <div class="section-heading">
+                <h2 id="projects-heading">Projects</h2>
+                <a href="https://ouragan84.itch.io/">All games on itch.io <span aria-hidden="true">↗</span></a>
             </div>
-        </div>
+            <div class="project-grid">
+            <article class="project-card">
+                <img class="project-image project-image--game" src="/a-purrfect-spell.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">Unity · Adventure</p>
+                    <h3>A Purrfect Spell</h3>
+                    <p>Help Milo, a witch’s cat, find five spell ingredients on an island full of unfriendly critters.</p>
+                    <div class="project-links"><a href="https://ouragan84.itch.io/a-purrfect-spell" aria-label="Play on itch.io — A Purrfect Spell">Play on itch.io<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image project-image--game" src="/deep-roots.jpg" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">Unity · Arcade defense</p>
+                    <h3>Deep Roots</h3>
+                    <p>Defend the last apple tree from hungry gnomes. Send roots underground and line up hits for bigger combos.</p>
+                    <div class="project-links"><a href="https://ouragan84.itch.io/deep-roots" aria-label="Play on itch.io — Deep Roots">Play on itch.io<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/pixel-war-banner.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">React · Spring Boot · PostgreSQL</p>
+                    <h3>Pixel War</h3>
+                    <p>A multiplayer canvas where players place pixels together, inspired by Reddit’s r/place.</p>
+                    <div class="project-links"><a href="https://pixel.edgarbaudry.dev/" aria-label="Play — Pixel War">Play<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/pixel-war" aria-label="Frontend — Pixel War">Frontend<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/pixel-war-api" aria-label="Backend — Pixel War">Backend<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/sea-of-prospects.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">WebGL · GLSL</p>
+                    <h3>Sea of Prospects</h3>
+                    <p>An endless ocean rendered on the GPU with foam, reflections, and buoyancy simulated in a custom rendering pipeline.</p>
+                    <div class="project-links"><a href="https://ship.edgarbaudry.dev/" aria-label="Try it — Sea of Prospects">Try it<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/sea-of-prospects" aria-label="Source — Sea of Prospects">Source<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/portal-banner.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">JavaScript · TinyGraphics</p>
+                    <h3>Portal Web Demo</h3>
+                    <p>A browser graphics demo that implements Portal-style rendering with custom projection matrices.</p>
+                    <div class="project-links"><a href="https://portal.edgarbaudry.dev/" aria-label="Try it — Portal Web Demo">Try it<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/CS-174A-portal-project" aria-label="Source — Portal Web Demo">Source<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/crypto-banner.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">Node.js · WebSockets</p>
+                    <h3>Cryptocurrency Simulator</h3>
+                    <p>A multiplayer simulation for creating, mining, and visualizing cryptocurrency transactions.</p>
+                    <div class="project-links"><a href="https://crypto.edgarbaudry.dev/" aria-label="Try it — Cryptocurrency Simulator">Try it<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/cryptocurrency_nodejs" aria-label="Source — Cryptocurrency Simulator">Source<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/blockem-banner.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">HTML · CSS · JavaScript</p>
+                    <h3>Block’em</h3>
+                    <p>A falling-block puzzle game playable in the browser.</p>
+                    <div class="project-links"><a href="https://block.edgarbaudry.dev/" aria-label="Play — Block’em">Play<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/blockem" aria-label="Source — Block’em">Source<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/clever-cloud-banner.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">React · Flask · PostgreSQL</p>
+                    <h3>Clever Cloud</h3>
+                    <p>A cloud storage app that uses multimodal embeddings to find files using text or drawings.</p>
+                    <div class="project-links"><a href="https://youtu.be/qBq9gJwNSXM" aria-label="Demo — Clever Cloud">Demo<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/clever-cloud-frontend" aria-label="Frontend — Clever Cloud">Frontend<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/clever-cloud-backend" aria-label="Backend — Clever Cloud">Backend<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/mlcar-banner.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">Unity · C# · Machine learning</p>
+                    <h3>Machine Learning Cars</h3>
+                    <p>Cars learn to drive around a Unity track using a neural network built from scratch and an evolutionary algorithm.</p>
+                    <div class="project-links"><a href="https://ouragan84.itch.io/machine-learning-cars" aria-label="Play on itch.io — Machine Learning Cars">Play on itch.io<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/machine-learning-cars" aria-label="Source — Machine Learning Cars">Source<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/fear-dark-banner.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">GameMaker · GML</p>
+                    <h3>Fear of the Dark</h3>
+                    <p>A dungeon crawler where you place torches, collect keys, and find the boss hiding beneath the maze.</p>
+                    <div class="project-links"><a href="https://ouragan84.itch.io/fear-of-the-dark" aria-label="Play on itch.io — Fear of the Dark">Play on itch.io<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/denote-banner.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">Electron · React · Node.js</p>
+                    <h3>Denote</h3>
+                    <p>A desktop text editor with language-model tools for rewriting text, filling gaps, and running prompts in context.</p>
+                    <div class="project-links"><a href="https://github.com/ouragan84/denote-app" aria-label="Frontend — Denote">Frontend<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/denote-backend" aria-label="Backend — Denote">Backend<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            <article class="project-card">
+                <img class="project-image" src="/skill-swipe-banner.png" alt="" loading="lazy" decoding="async">
+                <div class="project-content">
+                    <p class="project-stack">React Native · Node.js · MongoDB</p>
+                    <h3>Skill-Swipe</h3>
+                    <p>A cross-platform job-matching app with email verification and a swipe-based matching interface.</p>
+                    <div class="project-links"><a href="https://github.com/ouragan84/skill-swipe-app" aria-label="Frontend — Skill-Swipe">Frontend<span aria-hidden="true">↗</span></a><a href="https://github.com/ouragan84/skill-swipe-backend" aria-label="Backend — Skill-Swipe">Backend<span aria-hidden="true">↗</span></a></div>
+                </div>
+            </article>
+            </div>
+        </section>
 
-        <div class="project-card">
-            <img src="crypto-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Crypto Currency Simulator</h3>
-                <p>Multiplayer simulation of how crypto curriencies work by letting players create, mine, and visualize transactions.</p>
-                <p><strong>Technologies</strong>: <i>NodeJS, JavaScript, Websockets, Client Sessions, Crpytography</i></p>
-                <a class="try-it-btn" href="https://crypto.edgarbaudry.dev/">Try it out!</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/cryptocurrency_nodejs">Source Code</a>
+        <section class="career" id="experience" aria-labelledby="experience-heading">
+            <div class="shell career-inner">
+                <div>
+                    <h2 id="experience-heading">Experience</h2>
+                    <a class="career-link" href="https://www.linkedin.com/in/edgar-baudry-61491b1b1/">See my LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+                <ol class="experience-list">
+                <li class="experience-row">
+                    <p class="period">Nov 2025 – Present</p>
+                    <div class="experience-role">
+                        <span class="employer-logo"><img src="/employers/salesforce.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span>
+                        <div class="experience-copy">
+                            <h3>Senior AI Engineer</h3>
+                            <p class="organization">Salesforce</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="experience-row">
+                    <p class="period">Nov 2024 – Nov 2025</p>
+                    <div class="experience-role">
+                        <span class="employer-logo"><img src="/employers/regrello.jpg" alt="" loading="lazy" decoding="async" width="56" height="56"></span>
+                        <div class="experience-copy">
+                            <h3>AI Engineer</h3>
+                            <p class="organization">Regrello</p>
+                            <p>Built AI services for supply chain teams.</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="experience-row">
+                    <p class="period">Jul – Nov 2024</p>
+                    <div class="experience-role">
+                        <span class="employer-logo"><img src="/employers/alex.png" alt="" loading="lazy" decoding="async" width="56" height="56"></span>
+                        <div class="experience-copy">
+                            <h3>Founding Software Engineer</h3>
+                            <p class="organization">Alex AI (formerly Apriora)</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="experience-row">
+                    <p class="period">2022 – 2024</p>
+                    <div class="experience-role">
+                        <span class="employer-logo employer-logo--light-mark"><img src="/Activision-Logo.webp" alt="" loading="lazy" decoding="async" width="56" height="56"></span>
+                        <div class="experience-copy">
+                            <h3>Research Assistant, Engineering</h3>
+                            <p class="organization">Activision</p>
+                            <p>Developed backend features, improved CI and load monitoring with Jenkins and Prometheus, and maintained unit and integration tests.</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="experience-row">
+                    <p class="period">Jun – Sep 2022</p>
+                    <div class="experience-role">
+                        <span class="employer-logo employer-logo--light-mark"><img src="/Activision-Logo.webp" alt="" loading="lazy" decoding="async" width="56" height="56"></span>
+                        <div class="experience-copy">
+                            <h3>Software Engineering Intern</h3>
+                            <p class="organization">Activision</p>
+                            <p>Built machine-learning prototypes and backend applications with Spring, Docker, and GCP. Optimized SQL and Redis workloads.</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="experience-row">
+                    <p class="period">Aug 2021 – Jun 2022</p>
+                    <div class="experience-role">
+                        <span class="employer-logo employer-logo--light-mark"><img src="/smc-logo.png" alt="" loading="lazy" decoding="async" width="56" height="56"></span>
+                        <div class="experience-copy">
+                            <h3>Supplemental Instructor</h3>
+                            <p class="organization">Santa Monica College</p>
+                            <p>Led group study sessions, created learning activities, and managed course materials.</p>
+                        </div>
+                    </div>
+                </li>
+                <li class="experience-row">
+                    <p class="period">May – Sep 2021</p>
+                    <div class="experience-role">
+                        <span class="employer-logo employer-logo--light-mark"><img src="/MoodMe.png" alt="" loading="lazy" decoding="async" width="56" height="56"></span>
+                        <div class="experience-copy">
+                            <h3>AI / Software Engineering Intern</h3>
+                            <p class="organization">MoodMe</p>
+                            <p>Built web demos for facial recognition, background removal, and pose detection using React, TensorFlow, OpenCV, and FastAPI.</p>
+                        </div>
+                    </div>
+                </li>
+                </ol>
             </div>
-        </div>
+        </section>
 
-        <div class="project-card">
-            <img src="blockem-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Block'em</h3>
-                <p>Web version of a popular tetromino stacking game.</p>
-                <p><strong>Technologies</strong>: <i>HTML, JavaScript, CSS</i></p>
-                <a class="try-it-btn" href="https://block.edgarbaudry.dev/">Try it out!</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/blockem">Source Code</a>
+        <section class="shell education" id="education" aria-labelledby="education-heading">
+            <h2 id="education-heading">Education</h2>
+            <div class="education-grid">
+                <article>
+                    <h3>UCLA</h3>
+                    <p>Bachelor’s degree in Computer Science</p>
+                    <p>Association for Computing Machinery · LA Hacks · Dean’s Honor List</p>
+                </article>
+                <article>
+                    <h3>Santa Monica College</h3>
+                    <p>Associate’s degree in Computer Science</p>
+                    <p>Scholar’s Program · Game Development Club</p>
+                </article>
             </div>
-        </div>
+        </section>
+    </main>
 
-        <div class="project-card">
-            <img src="clever-cloud-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Clever Cloud</h3>
-                <p>A cloud storage app with multimodal embedding vector indexing to allow to search file meaningfully with text and drawings</p>
-                <p><strong>Technologies</strong>: <i>React, Flask, Embedding Models, Postgres, Vector Databases, Semantic Search</i></p>
-                <a class="try-it-btn" href="https://youtu.be/qBq9gJwNSXM">Demo</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/clever-cloud-backend">Backend</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/clever-cloud-frontend">Frontend</a>
-            </div>
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <a class="wordmark" href="#top">Edgar Baudry<span>.</span></a>
+            <a href="mailto:edgar.baudry@gmail.com">edgar.baudry@gmail.com</a>
         </div>
-       
-        <div class="project-card">
-            <img src="mlcar-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Machine Learning Cars</h3>
-                <p>Cars that learn to drive around a track in Unity. The Neural Network is made from scratch, with an evolutionary algorithm for improving the model over time.</p>
-                <p><strong>Technologies</strong>: <i>Unity, C#, Neural Network, Machine Learning</i></p>
-                <a class="try-it-btn" href="https://ouragan84.itch.io/machine-learning-cars">Try it out!</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/machine-learning-cars">Source Code</a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <img src="fear-dark-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Fear of the Dark</h3>
-                <p>Dungeon crawler game made in gamemaker, playable in the web. Use torches to illuminate the dungeon, and find the keys to get out of the dungeon!</p>
-                <p><strong>Technologies</strong>: <i>GameMaker, GML Code</i></p>
-                <a class="try-it-btn" href="https://ouragan84.itch.io/fear-of-the-dark">Try it out!</a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <img src="clock-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Arduino Alarm Clock</h3>
-                <p>Alarm clock made with an arduino. Uses shift registers to control the 7-segment displays.</p>
-                <p><strong>Technologies</strong>: <i>Arduino, C, Shift Registers</i></p>
-                <a class="try-it-btn" href="https://www.youtube.com/playlist?list=PLgFkolLmfky411Fw1dRAMlPvC4GmgNmkm">Video Demos</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/Arduino-Alarm-Clock">Source Code</a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <img src="denote-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Denote</h3>
-                <p>A full-stack text editor, leveraging Large Language Models for features such as "beautify text", "fill-in the blanks", "prompt"/ engineered prompts for the AI responses to have context and format.</p>
-                <p><strong>Technologies</strong>: <i>ElectronJS, React, NodeJs, MongoDB, LLMs, Prompt Engineering</i></p>
-                <a class="source-code-btn" href="https://github.com/ouragan84/denote-app">Front-End Code</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/denote-backend">Back-End Code</a>
-            </div>
-        </div>
-
-        <div class="project-card">
-            <img src="skill-swipe-banner.png" alt="Project 2 Banner">
-            <div class="project-details">
-                <h3>Skill-Swipe</h3>
-                <p>A full-stack "Tinder for Work" mobile app. User registration with email verification, matching algorithm, and polished cross-platform mobile app.</p>
-                <p><strong>Technologies</strong>: <i>React Native, NodeJS, NodeMailer, Websockets, JSON Web Tokens, MongoDB, password hashing</i></p>
-                <a class="source-code-btn" href="https://github.com/ouragan84/skill-swipe-app">Front-End Code</a>
-                <a class="source-code-btn" href="https://github.com/ouragan84/skill-swipe-backend">Back-End Code</a>
-            </div>
-        </div>
-
-    </section>
-
-    <h1 class="experience-title" id="experience">
-        Experience
-    </h1>
-
-    <section class="experience">
-        <div class="experience-card">
-            <img src="Activision-Logo.webp" alt="Company 1 Logo">
-            <div class="experience-details">
-                <h3>Research Assistant Engineering</h3>
-                <p>Activision</p>
-                <p class="date">Nov 2022 - Present</p>
-                <ul> 
-                    <li>Maintain and Develop Features for Large Scale Backend Applications and Databases</li>
-                    <li>Optimized CI/CD Pipeline for Team and Load Monitoring for Stakeholders with Jenkins and Prometheus</li>
-                    <li>Created Unit Tests and Integration Tests, and Identified and Fixed Error Reports</li>
-                </ul>
-            </div>
-        </div>
-    
-        <div class="experience-card">
-            <img src="Activision-Logo.webp" alt="Company 2 Logo">
-            <div class="experience-details">
-                <h3>Software Engineering Intern</h3>
-                <p>Activision</p>
-                <p class="date">Jun 2022 - Sep 2022</p>
-                <ul> 
-                    <li>Researched and Built POCs using ML to Improve the User Experience and Automate Quality Assurance</li>
-                    <li>Built and Distributed Backend Applications using Java Spring Framework, Docker, and GCP</li>
-                    <li>Maintained and Optimized Large Databases with SQL and Redis</li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="experience-card">
-            <img src="smc-logo.png" alt="Company 2 Logo">
-            <div class="experience-details">
-                <h3>Supplemental Instructor</h3>
-                <p>Santa Monica College</p>
-                <p class="date">Aug 2021 - Jun 2022</p>
-                <ul> 
-                    <li>Facilitated out-of-class group study sessions resulting in a 30% increase in test scores.</li>
-                    <li>Created engaging activities to assist learning development.</li>
-                    <li>Managed course content and post announcements to engage students and keep them current.</li>
-                </ul>
-            </div>
-        </div>
-        
-        <div class="experience-card">
-            <img src="MoodMe.png" alt="Company 2 Logo">
-            <div class="experience-details">
-                <h3>AI/Software Engineering Intern</h3>
-                <p>MoodMe</p>
-                <p class="date">May 2021 - Sep 2021</p>
-                <ul> 
-                    <li>Design and build interactive facial recognition, background removal, and hand pose detection apps.</li>
-                    <li>Used REACT, TensorFlow, OpenCV, and FastAPI to program AI-based computer vision for the web.</li>
-                    <li>Presented the applications to potential investors and uploaded them on the website: mood-me.com</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <h1 class="experience-title" id="experience">
-        Education
-    </h1>
-
-    <section class="experience">
-        <div class="experience-card">
-            <img src="ucla.png" alt="Company 1 Logo">
-            <div class="experience-details">
-                <h3>Bachelor's degree, Computer Science, 3.66 GPA</h3>
-                <p>UCLA</p>
-                <p class="date">Aug 2022 - Jun 2024</p>
-                <p>Activities: Association for Computing Machinery, LA Hacks, Dean’s Honor List</p>
-            </div>
-        </div>
-    
-        <div class="experience-card">
-            <img src="smc-logo.png" alt="Company 2 Logo">
-            <div class="experience-details">
-                <h3>Associate's degree, Computer Science, 4.0 GPA</h3>
-                <p>Santa Monica College</p>
-                <p class="date">Aug 2022 - Jun 2024</p>
-                <p>Activities: Scholar's Program, Game Development Club</p>
-            </div>
-        </div>
-    </section>
-    
-
-    <footer>
-        <p>edgar.baudry@gmail.com &copy; 2023</p>
     </footer>
 </body>
 </html>
